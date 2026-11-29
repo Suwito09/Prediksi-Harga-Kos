@@ -1,0 +1,200 @@
+# Batch 3 — Mamikos Surabaya termurah dulu (sort=price,asc), 29 Nov 2026, 198 listing, Rp125.000-Rp450.000
+# Format: name|kecamatan|tipe|price_rp|ac(1/0/-)|kmd(1/0/-)|wifi(1/0/-) ; "-" = tidak tercantum di kartu
+Kost Ibu Mul Tipe A|Gubeng|Putri|125000|1|-|-
+Kost Umi Jono|Gubeng|Putra|250000|-|-|-
+Kost Ud Kaswan|Karang Pilang|Campur|300000|-|-|-
+Kost Rakyat|Karang Pilang|Campur|300000|-|-|-
+Kost Pak Abu|Sukomanunggal|Campur|300000|-|-|-
+Kost Engella I|Simokerto|Putra|300000|-|-|-
+Kost Habbah Tipe Non Ac|Wonokromo|Putri|300000|-|-|-
+Kost Arrohman|Asem Rowo|Campur|300000|-|-|-
+Kost Ibu Is|Karang Pilang|Campur|300000|-|-|1
+Kost Ngagel Wasana Tipe A Baru|Gubeng|Putra|300000|-|-|-
+Kost Wisma Ibadullah Tipe Asrama|Dukuhpakis|Putra|300000|-|-|-
+Kost Mbak Sih|Wiyung|Campur|300000|-|-|-
+Kost Gemol|Wiyung|Campur|310000|-|-|-
+Kost Nala I Bawah|Karangpilang|Campur|337500|-|1|-
+Kost Bu Noer|Wonokromo|Putra|350000|-|-|1
+Kost Bu Mamik Tipe Standart|Dukuh Pakis|Putra|350000|-|-|-
+Kost Tanjung Sari Jaya|Sukomanunggal|Campur|350000|-|-|-
+Kost Pak Rokim|Benowo|Campur|350000|-|1|-
+Kost Bayu Vespa|Tandes|Putra|350000|-|-|-
+Kost Pak Heri I|Simokerto|Putri|350000|-|-|1
+Kost Murah Tipe A|Tenggilis Mejoyo|Campur|350000|-|-|-
+Kost Steve|Pakal|Campur|350000|-|-|-
+Kost Bapak Edot|Gubeng|Campur|350000|-|-|-
+Kost Dini|Wonocolo|Campur|350000|-|-|-
+Kost Ibu Elly Tipe A|Sukolilo|Putri|350000|-|-|1
+Kost Umbar|Tandes|Campur|350000|-|-|-
+Kost Bu Hasan Tipe 1|Sawahan|Campur|350000|-|-|-
+Kost Pak Um|Tandes|Campur|350000|-|-|-
+Kost Pak Hadi Wonorejo Timur|Rungkut|Campur|350000|-|-|-
+Kost Wisma Ibadullah Tipe B|Dukuhpakis|Putra|350000|-|-|-
+Kost Sri Simo|Sukomanunggal|Putri|350000|-|1|-
+Kost Dea Yuni|Genteng|Campur|350000|-|-|-
+Kost Dewi 23|Gubeng|Campur|350000|-|-|-
+Kost Bu Yuli|Tambaksari|Campur|350000|-|-|-
+Kost B Retno Tipe A|Kenjeran|Campur|350000|-|1|-
+Kost Ibu Yustin Kapas Madya|Tambaksari|Campur|350000|-|-|-
+Kost Ayu Savitri|Tambaksari|Putri|350000|-|-|-
+Kost Vitri|Kenjeran|Campur|350000|-|-|-
+Kost Setro Tipe B|Bulak|Campur|355000|-|-|-
+Kost Kramat 365|Wiyung|Campur|365000|-|-|-
+Kost Lusi I Tipe Sedang|Sukomanunggal|Campur|365000|-|1|-
+Kost Bu Kalim Tipe A|Tandes|Campur|370000|-|-|1
+Kost Ambar|Kenjeran|Campur|375000|-|-|-
+Kost Bu Dody|Pakal|Putri|375000|-|-|1
+Kost Pak Sodiq|Tambaksari|Campur|380000|-|-|-
+Kost Abd Aziz 1 Tipe A|Sukolilo|Putri|385000|-|-|1
+Kost Talita|Tambaksari|Putri|399900|-|-|1
+Kost 45 Tipe Standard|Sukomanunggal|Campur|400000|-|-|-
+Kost Bu Jaman Tipe A|Sawahan|Putri|400000|-|-|-
+Kost Jemur Ngawinan Ismanto Tipe A|Wonocolo|Putra|400000|-|-|-
+Kost Ploso Kapas Krampung Tipe B|Tambaksari|Putra|400000|-|-|-
+Kost Joesyra Tipe Standar|Pakal|Campur|400000|-|1|-
+Kost Bu Dewi Tipe A|Sukolilo|Putra|400000|-|-|-
+Kost Tengger|Benowo|Campur|400000|-|1|-
+Kost Ratna Jaya Satelit Tanjungsari Standard|Sukomanunggal|Campur|400000|-|-|-
+Kost Ratna Jaya Tanjungsari Tipe Standar|Sukomanunggal|Campur|400000|-|-|-
+Kost Hijau Matahari Tipe Ekonomis|Sawahan|Campur|400000|-|-|1
+Kost Necc 155 Tipe Ekonomis Non Ac|Rungkut|Campur|400000|-|-|-
+Kost Abah Haidar Tipe A|Sawahan|Putra|400000|-|-|-
+Kost Jasmine Tipe A|Rungkut|Putri|400000|-|-|1
+Kost Ibu Wiwit|Krembangan|Putri|400000|-|-|1
+Kost Steve Vanus Hidayat Tipe B|Benowo|Campur|400000|-|-|-
+Kost Syahira 1|Benowo|Campur|400000|-|-|-
+Kost Siti Zubaidah Tipe A|Sukolilo|Putri|400000|-|-|1
+Kost Bu Yatno Tipe B|Rungkut|Campur|400000|-|-|-
+Kost Ploso Kapas Krampung Tipe C|Tambaksari|Putra|400000|-|-|-
+Kost Ratna Jaya Standart|Sukomanunggal|Campur|400000|-|-|-
+Kost Pak Amsal|Gubeng|Putri|400000|-|-|-
+Kost Ibu Asnun|Tegalsari|Putri|400000|-|-|1
+Kost Bu Wati|Gunung Anyar|Putri|400000|-|-|-
+Kost Bu Sumadi|Tambaksari|Putra|400000|-|-|-
+Kost Ibu Syafitri|Pakal|Campur|400000|-|1|-
+Kost Pak Khamdi|Pabean Cantikan|Putra|400000|-|-|-
+Kost Pak Sidik|Wonocolo|Campur|400000|-|-|-
+Kost Bu Kadek Tipe A|Wiyung|Putri|400000|-|1|-
+Kost Bu Suyit|Wonokromo|Putra|400000|-|-|-
+Kost Ibu Seni|Simokerto|Campur|400000|-|-|-
+Kost Heri|Sukomanunggal|Putri|400000|-|-|1
+Kost Bu Rama|Tambaksari|Campur|400000|-|-|1
+Kost Ratna Jaya Tjsari Tipe Standart|Sukomanunggal|Campur|400000|-|-|-
+Kost Ngaglik Tipe B|Genteng|Campur|400000|-|-|-
+Kost Subakri Tipe A|Gubeng|Putra|400000|-|-|-
+Kost Simo Tipe A|Sawahan|Campur|400000|-|-|-
+Kost Bapak Yatim|Tegalsari|Putra|400000|-|-|-
+Kost Barata Jaya Standart|Gubeng|Putra|400000|-|-|-
+Kost Pelangi Tipe A|Benowo|Campur|400000|-|-|1
+Kost Edi Suntoro|Mulyorejo|Putra|400000|-|-|-
+Kost Balong|Tandes|Campur|400000|-|-|-
+Kost Kalibokor Standart|Gubeng|Putri|400000|-|-|-
+Kost Bu Yati 26|Pabean Cantikan|Putra|400000|-|-|1
+Kost Pak H Bukhori tipe A|Sukolilo|Putra|400000|-|-|-
+Kost Bila|Lakarsantri|Putra|400000|-|-|-
+Kost Khayangan Tipe A|Sukomanunggal|Campur|400000|-|-|-
+Kost Bu Karti|Wonokromo|Putri|400000|-|-|-
+Kost Barokah Tipe Vip|Sukolilo|Putri|400000|-|-|1
+Kost Mas Yunus Nginden|Sukolilo|Putra|400000|-|-|-
+Kost Indekos Ibu Hilwatun Tipe A|Wonokromo|Putri|400000|-|-|1
+Kost Suwarno Tipe A|Tandes|Putra|400000|-|-|-
+Kost Pojok Lidah Wetan Tipe B|Lakarsantri|Putri|400000|-|1|-
+Kost Adinda Tipe A|Gunung Anyar|Putra|400000|-|-|1
+Kost Murmer|Sawahan|Putra|400000|-|-|1
+Kost Vilanda|Dukuhpakis|Campur|400000|-|-|-
+Kost Bu Mariyatun Tipe A|Sambikerep|Putri|400000|-|-|-
+Kost Ibu Alfia|Genteng|Putri|400000|-|-|-
+Kost Yasinntaa Tipe C|Lakarsantri|Putri|400000|-|-|-
+Kost Ngaglik Tipe A|Genteng|Campur|400000|-|-|-
+Kost Simolawang Tipe A|Simokerto|Campur|400000|-|-|1
+Kost Ijo|Wonokromo|Putri|400000|-|-|-
+Kost Mbah Djun|Rungkut|Putri|400000|-|-|-
+Kost Griya Kebraon Barat|Karang Pilang|Putra|400000|-|1|-
+Kost 105 Merr Tipe C|Rungkut|Campur|400000|-|-|-
+Kost Jayakaya|Sambikerep|Campur|400000|-|1|-
+Kost Kayumas|Semampir|Campur|400000|-|-|-
+Kost Bu Titin Tipe B|Wonokromo|Putri|400000|-|-|-
+Kost Putri Keputih 3B Tipe A|Sukolilo|Putri|400000|-|-|-
+Kost Anik|Tandes|Campur|400000|-|-|-
+Kost Aqila|Bubutan|Campur|400000|-|-|-
+Kost Simorejosari|Sukomanunggal|Campur|400000|-|-|-
+Kost Lumintu Tipe A|Gedangan|Campur|400000|-|-|-
+Kost Alphine Tipe Standart|Rungkut|Putra|400100|-|-|-
+Kost Aba Muali|Krembangan|Campur|410000|-|-|-
+Kost Menik|Gunung Anyar|Campur|415000|-|-|-
+Kost Pak Gunawan Tipe A|Sambikerep|Campur|420000|-|-|-
+Kost KHS Tipe B|Krembangan|Campur|420000|-|-|-
+Kost KHS Tipe A|Krembangan|Campur|420000|-|-|-
+Kost Ratna Jaya Tipe Standar|Sukomanunggal|Campur|400000|-|-|-
+Kost Ibu Titin Tipe A|Kebomas|Putri|425000|-|1|1
+Kost Pisces Phone Subaraya|Tandes|Campur|425000|-|-|-
+Kost Omkos|Gubeng|Putri|425000|-|-|-
+Kost Hijau Matahari Tipe Standart|Sawahan|Campur|430000|-|-|1
+Kost Pak Rusdi Siwalankerto|Wonocolo|Putri|430000|-|-|-
+Kost Pandega Citrabangsa Tipe Biasa|Sukolilo|Putri|440000|-|1|1
+Kost Abah Subur 1 Tipe A|Wonokromo|Putra|445000|-|-|-
+Kost Mat Richan|Wonocolo|Campur|449000|-|1|-
+Kost Bu Zainab Tipe Standar|Sawahan|Putri|450000|-|-|-
+Kost Dream Land Store Semolowaru Tipe Non Ac|Sukolilo|Putri|450000|-|-|1
+Kost Kedurus GG 4 B|Karangpilang|Putra|450000|-|-|1
+Kost Pak Usman Tipe A|Tambaksari|Campur|450000|-|-|-
+Kost Gang III|Sukolilo|Putra|450000|-|-|1
+Kost Bu Ripno|Gunung Anyar|Campur|450000|-|-|1
+Kost Bu Sri Martini I|Sukolilo|Putra|450000|-|-|-
+Kost Bu Sri Gojek|Sukolilo|Putra|450000|-|-|-
+Kost Cito Masjid Al Akbar Tipe A|Gayungan|Putra|450000|-|-|-
+Kost 58 Tipe Kamar Atas|Mulyorejo|Putri|450000|-|-|1
+Kost Randy Tipe A|Lakarsantri|Putra|450000|-|-|-
+Kost Sri Peni Tipe A|Karangpilang|Putra|450000|-|1|-
+Kost Hj Mai|Karangpilang|Campur|450000|-|1|-
+Kost Yasinntaa Tipe B|Lakarsantri|Putri|450000|-|-|-
+Kost Bapak Kusnan 2 Tipe A|Gubeng|Putra|450000|-|-|-
+Kost Ku Vilanda|Sawahan|Campur|450000|-|-|1
+Kost Adi|Rungkut|Campur|450000|-|1|-
+Kost Nia Tipe Standar|Tambaksari|Campur|450000|-|-|-
+Kost Tuban 90|Bubutan|Putra|450000|-|-|1
+Kost Bpk Darsono Tipe A|Sukolilo|Putra|450000|-|-|-
+Kost Abah Haidar Tipe B|Sawahan|Putra|450000|-|-|-
+Kost 58 Tipe Standar|Mulyorejo|Campur|450000|-|-|1
+Kost Pipit Tipe B|Kenjeran|Putri|450000|-|-|-
+Kost 77 Pabean|Pabean Cantikan|Campur|450000|-|-|-
+Kost 105 Merr Tipe A|Rungkut|Campur|450000|-|-|-
+Kost Bu Wardi Tipe Standart Kml|Sukomanunggal|Campur|450000|-|-|-
+Kost Susiawati|Sawahan|Putra|450000|-|-|-
+Kost Mother Julia Merr Pondok Nirwana|Rungkut|Putri|450000|-|-|-
+Kost Harmony Putat Jaya|Sawahan|Campur|450000|-|-|-
+Kost Bu Sulimah|Sukolilo|Putra|450000|-|-|-
+Kost Bapak Kusnan 4|Gubeng|Putri|450000|-|-|1
+Kost Shal Tipe B|Gubeng|Putri|450000|-|-|1
+Kost Bu Udin|Mulyorejo|Putri|450000|-|-|1
+Kost Ibu Ismiati|Sawahan|Putra|450000|-|-|1
+Kost 14|Tegalsari|Putri|450000|-|-|1
+Kost Juwono Tipe B|Sukolilo|Putra|450000|-|-|1
+Kost Suhartiningsih|Sukolilo|Putri|450000|-|-|1
+Kost Serafinna Asri Residence Tipe B|Rungkut|Putri|450000|-|-|-
+Kost Manyar Tegal 1|Mulyorejo|Campur|450000|-|-|-
+Kost Marine Tipe Standar|Wiyung|Campur|450000|-|-|-
+Kost Pagar Coklat Tembok Oranye Tipe A|Wonokromo|Putra|450000|-|-|-
+Kost Bu Elly|Gubeng|Putra|450000|-|-|-
+Kost Bapak Supaat Tipe A|Dukuhpakis|Putra|450000|-|-|-
+Kost Bumamik Tipe A|Wiyung|Campur|450000|-|1|-
+Kost Ibu Elma Tipe B1|Tambaksari|Putri|450000|-|-|-
+Kost Mas Win Tipe A|Pabean Cantikan|Putri|450000|-|-|-
+Kost Pak Valentino Susfriyanda Tipe B|Sawahan|Campur|450000|-|-|1
+Kost Wisata Lidah Wetan Tipe C|Lakarsantri|Campur|450000|-|-|-
+Kost Sri Peni Tipe Standart|Karangpilang|Campur|450000|-|1|-
+Kost Bey|Wonokromo|Campur|450000|-|-|-
+Kost Sofiatun Tipe A|Wonokromo|Campur|450000|-|-|-
+Kost Suchri Home|Genteng|Putra|450000|-|-|1
+Kost Ahmad Tipe A|Sukolilo|Putra|450000|-|-|-
+Kost Silver 2F|Sukolilo|Putra|450000|-|-|-
+Kost Anti|Sukolilo|Putra|450000|-|-|-
+Kost Salma Tipe B|Gubeng|Putri|450000|-|-|1
+Kost Asmaniyah 106|Sukolilo|Putra|450000|-|-|1
+Kost Bu Mariyatun Tipe B|Sambikerep|Campur|450000|-|-|-
+Kost Kalem|Sambikerep|Putra|450000|-|-|1
+Kost Agus Salim Tipe A|Gunung Anyar|Putra|450000|-|-|1
+Kost Pagesangan Gg Tenes Tipe A|Jambangan|Campur|450000|-|1|-
+Kost Bu Yustinah|Sambikerep|Campur|450000|-|1|-
+Kost Bu Ika Mangesti|Tandes|Campur|450000|-|1|-
+Kost Kauman|Pakal|Campur|450000|-|1|-

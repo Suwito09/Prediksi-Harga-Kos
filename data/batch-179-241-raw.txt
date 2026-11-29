@@ -1,0 +1,65 @@
+# Batch 2 — Mamikos Surabaya, 29 Nov 2026, sort harga termahal dulu, no. 179-241
+# Format: name|kecamatan|tipe|price_rp|ac(1/0/-)|kmd(1/0/-)|wifi(1/0/-) ; "-" = tidak tercantum di kartu
+Kost Aurora House|Wiyung|Campur|2500000|1|1|1
+Kost Marama Tipe B|Sukolilo|Putri|1875000|1|1|1
+Kost Shelia UPN Tipe A|Rungkut|Putri|1425000|1|1|1
+Kost Tiara Sidosermo Tipe B|Wonocolo|Putri|1125000|1|1|1
+Kost Griyaku Deluxe|Sukolilo|Putra|1650000|1|1|1
+Kost Bu Eko|Tambaksari|Putri|1500000|1|1|1
+Kost Ismaitha Tipe A|Sukolilo|Putri|1125000|1|-|1
+Kost Medokan Asri Tengah II Tipe Executive|Rungkut|Putri|1500000|1|1|1
+Kost Bu Rizka 9|Rungkut|Putra|650000|-|1|1
+Kost KNK Medokan Asri Tipe A|Rungkut|Putri|1725000|1|1|1
+Kost Sumurwelut Amd 53 Tipe A|Lakarsantri|Campur|950000|1|1|1
+Kost Siwalankerto Permai Tipe C|Wonocolo|Putra|925000|1|1|1
+Kost Ibu Enny|Sawahan|Campur|1500000|1|1|1
+Kost Aliya|Wonocolo|Campur|1400000|1|1|1
+Kost Classy Tipe D1|Tenggilis Mejoyo|Putri|2750000|1|1|1
+Kost Bahagia UPN Tipe A|Rungkut|Putra|1500000|1|1|1
+Kost Eksklusif Ngagel Tipe A|Gubeng|Putri|2300000|-|-|1
+Kost Monic Living WM Dinoyo Tipe A|Tegalsari|Putri|1600000|1|-|1
+Kost Bumi Marina Emas Tipe A|Sukolilo|Putra|1700000|1|-|1
+Kost Dhania Tipe B|Tenggilis Mejoyo|Putri|2050000|1|1|1
+Kost Cozy Tipe Standard VVIP|Sambikerep|Campur|1750000|1|1|1
+Kost Crab River Airlangga Tipe A|Tambaksari|Putri|1625000|1|1|1
+Kost Happy Home|Sukolilo|Putra|2300000|1|1|1
+Kost Kertomenanggal Tipe Standar|Gayungan|Campur|1599998|1|1|1
+Kost Ngagel STTS|Gubeng|Putri|1600000|1|1|1
+Kost Barata Jaya 1C|Gubeng|Putra|1500000|1|1|1
+Kost Samara Tipe Premium|Simokerto|Campur|2500000|1|1|1
+Kost Eksklusif Dharmahusada Permai Tipe A|Mulyorejo|Putri|2650000|1|-|1
+Kost Lenora House Tipe A2|Tenggilis Mejoyo|Campur|2250000|1|1|1
+Kost Oranye 1|Sambikerep|Putri|1500000|1|1|1
+Kost Asri Utara XI Tipe C|Rungkut|Putri|925000|-|-|1
+Kost Vely VIP|Gubeng|Putri|1600000|1|-|1
+Kost Ibu Titin Tipe A|Kebomas|Putri|425000|-|1|1
+Kost Tulip Exclusive UPN Tipe Standar Single Bed|Rungkut|Putra|1650000|1|1|1
+Kost Mela Tipe A|Rungkut|Putri|1300000|-|-|1
+Kost Nicky 2 Tipe Standart Medium High Sukomanunggal|Suko Manunggal|Putri|1600000|1|1|1
+Kost Mast Tipe A|Karangpilang|Putra|1750000|1|1|1
+Kost Rh White House|Gubeng|Putri|1600000|1|1|1
+Kost Tien Safira Executive|Mulyorejo|Putri|2900000|1|1|1
+Kost Tenggilis Permai B24 Executive|Tenggilis Mejoyo|Putra|950000|-|1|1
+Kost Bobo 4 Unesa Bobo Smart|Lakarsantri|Putri|1600000|1|1|1
+Kost Feldo 1 UPN|Rungkut|Campur|750000|-|-|1
+Kost Dino II Tipe Standar|Rungkut|Putra|800000|-|-|1
+Kost Idola Tipe A|Bubutan|Putri|500000|-|-|1
+Kost Koe Alana Tipe B|Karangpilang|Putra|1975000|1|-|1
+Kost 22 Tipe A|Gubeng|Putri|1500000|1|1|1
+Kost Kertajaya 6 Tipe C|Gubeng|Campur|2100000|1|1|1
+Kost Baratajaya Tipe Eksekutif Grand Deluxe|Gubeng|Putra|3500000|1|1|1
+Kost Kateje Tipe A|Sukolilo|Putri|1500000|1|1|1
+Kost Agus|Sawahan|Putri|900000|-|-|1
+Kost Pink|Dukuh Pakis|Putri|1000000|-|1|1
+Kost Risky Vvip|Tambaksari|Putra|750000|-|-|-
+Kost Dgae Tipe A|Gunung Anyar|Putri|1540000|1|1|1
+Kost Ayu Wonorejo UPN Tipe Standar|Rungkut|Putri|1000000|1|1|1
+Kost Najwa|Wonocolo|Putri|1300000|1|1|1
+Kost AI 10|Rungkut|Putra|900000|1|-|1
+Kost Inn App Tipe B|Tenggilis Mejoyo|Campur|1675000|1|1|1
+Kost Alhanan|Gubeng|Putri|750000|-|-|1
+Kost Ismaitha Tipe B|Sukolilo|Putri|875000|1|-|1
+Kost Graha 92 Dr Soetomo Tipe Standar|Tambaksari|Putri|1800000|1|1|1
+Kost Idaman Tipe B|Tenggilis Mejoyo|Putri|1015000|1|-|1
+Kost Bu Handoyo Tipe B|Gubeng|Putri|750000|-|-|1
+Kost Eksklusif Whisper Tipe A|Mulyorejo|Putri|2850000|1|1|1

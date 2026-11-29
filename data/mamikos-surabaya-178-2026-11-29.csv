@@ -1,0 +1,179 @@
+name,kecamatan,region,room_type,price,ac,bathroom_inside,wifi,parking,kitchen,laundry,size_m2,source,scraped_at
+Kost Habibie Ploso Tipe A,Tambaksari,Surabaya Timur,Standar,1550000,1,1,1,1,1,0,10.54,Mamikos,2026-11-29
+Kost Zahra Co Living UPN Tipe A,Rungkut,Surabaya Timur,Deluxe,1775000,1,1,1,0,0,0,,Mamikos,2026-11-29
+Kost Nexa ITS Tipe B,Mulyorejo,Surabaya Timur,Standar,2175000,1,1,1,0,0,0,,Mamikos,2026-11-29
+Kost Surya Tipe A,Tambaksari,Surabaya Timur,Standar,1675000,1,1,1,0,0,0,,Mamikos,2026-11-29
+Kost Nexa ITS Tipe A,Mulyorejo,Surabaya Timur,Deluxe,2325000,1,1,1,0,0,0,,Mamikos,2026-11-29
+Kost Asri Tipe B,Rungkut,Surabaya Timur,Standar,1625000,1,1,1,0,0,0,,Mamikos,2026-11-29
+Kost Asri Tipe C,Rungkut,Surabaya Timur,Standar,1325000,1,0,1,0,0,0,,Mamikos,2026-11-29
+Kost Nexa ITS Tipe C,Mulyorejo,Surabaya Timur,Standar,2025000,1,1,1,0,0,0,,Mamikos,2026-11-29
+Kost Zahra Co Living UPN Tipe B,Rungkut,Surabaya Timur,Standar,1675000,1,1,1,0,0,0,,Mamikos,2026-11-29
+Kost Legno Tipe B,Dukuh Pakis,Surabaya Barat,Standar,2225000,1,0,1,0,0,0,,Mamikos,2026-11-29
+Kost Bu Hen UPN Tipe A,Rungkut,Surabaya Timur,Standar,1675000,1,0,1,0,0,0,,Mamikos,2026-11-29
+Kost Surya Tipe C,Tambaksari,Surabaya Timur,Standar,1575000,1,1,1,0,0,0,,Mamikos,2026-11-29
+Kost Asri Tipe A,Rungkut,Surabaya Timur,Standar,1825000,1,1,1,0,0,0,,Mamikos,2026-11-29
+Kost Surya Tipe D,Tambaksari,Surabaya Timur,Standar,1375000,1,1,1,0,0,0,,Mamikos,2026-11-29
+Kost Surya Tipe B,Tambaksari,Surabaya Timur,Standar,1625000,1,1,1,0,0,0,,Mamikos,2026-11-29
+Kost Bu Hen UPN Tipe B,Rungkut,Surabaya Timur,Standar,1375000,0,0,1,0,0,0,,Mamikos,2026-11-29
+Kost Berkah Wonorejo Tipe A,Rungkut,Surabaya Timur,Standar,1525000,1,1,1,0,0,0,,Mamikos,2026-11-29
+Kost Casa Hue Tipe A,Sawahan,Surabaya Pusat,Standar,1950000,1,0,1,0,0,0,,Mamikos,2026-11-29
+Kost Raya Mulyosari ITS Tipe A,Mulyorejo,Surabaya Timur,Standar,1675000,1,0,1,0,0,0,,Mamikos,2026-11-29
+Kost Calvebre House Pakuwon Mall Tipe A,Dukuh Pakis,Surabaya Barat,Deluxe,2325000,1,1,1,0,0,0,,Mamikos,2026-11-29
+Kost Legno Tipe D,Dukuh Pakis,Surabaya Barat,Standar,1840000,1,0,1,0,0,0,,Mamikos,2026-11-29
+Kost Legno Tipe A,Dukuh Pakis,Surabaya Barat,Deluxe,2500000,1,1,1,0,0,0,,Mamikos,2026-11-29
+Kost Kirana House UNTAG Tipe A,Sukolilo,Surabaya Timur,Deluxe,2325000,1,1,1,0,0,0,,Mamikos,2026-11-29
+Kost Kirana House UNTAG Tipe B,Sukolilo,Surabaya Timur,Standar,1925000,1,1,1,0,0,0,,Mamikos,2026-11-29
+Kost Calvebre House Pakuwon Mall Tipe B,Dukuh Pakis,Surabaya Barat,Standar,2025000,1,1,1,0,0,0,,Mamikos,2026-11-29
+Kost Legno Tipe E,Dukuh Pakis,Surabaya Barat,Standar,1675000,1,0,1,0,0,0,,Mamikos,2026-11-29
+Kost Ciputra Tipe B,Sambikerep,Surabaya Barat,Eksklusif,2925000,1,1,1,0,0,0,,Mamikos,2026-11-29
+Kost Griya Tydif UWKS Tipe A,Suko Manunggal,Surabaya Barat,Standar,875000,0,1,1,0,0,0,,Mamikos,2026-11-29
+Kost Legno Tipe C,Dukuh Pakis,Surabaya Barat,Standar,1950000,1,0,1,0,0,0,,Mamikos,2026-11-29
+Kost Newtonhill Tipe B,Lakarsantri,Surabaya Barat,Standar,2100000,1,0,1,0,0,0,,Mamikos,2026-11-29
+Kost Newtonhill Tipe C,Lakarsantri,Surabaya Barat,Standar,2000000,1,0,1,0,0,0,,Mamikos,2026-11-29
+Kost Marviano Mulyosari Tipe A,Mulyorejo,Surabaya Timur,Standar,2325000,1,1,1,0,0,0,,Mamikos,2026-11-29
+Kost Newtonhill Tipe D,Lakarsantri,Surabaya Barat,Standar,1950000,1,0,1,0,0,0,,Mamikos,2026-11-29
+Kost Griya Tydif UWKS Tipe B,Suko Manunggal,Surabaya Barat,Standar,775000,0,1,1,0,0,0,,Mamikos,2026-11-29
+Kost Berkah Wonorejo Tipe B,Rungkut,Surabaya Timur,Standar,1325000,1,1,1,0,0,0,,Mamikos,2026-11-29
+Kost Newtonhill Tipe A,Lakarsantri,Surabaya Barat,Standar,2300000,1,0,1,0,0,0,,Mamikos,2026-11-29
+Kost Ciputra Tipe A,Sambikerep,Surabaya Barat,Eksklusif,3295000,1,1,1,0,0,0,,Mamikos,2026-11-29
+Kost Newtonhill Tipe E,Lakarsantri,Surabaya Barat,Standar,1850000,1,0,1,0,0,0,,Mamikos,2026-11-29
+Kost Klampis Aji II Tipe A,Sukolilo,Surabaya Timur,Standar,1725000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Klampis Aji II Tipe B,Sukolilo,Surabaya Timur,Standar,1575000,1,0,1,,,,,Mamikos,2026-11-29
+Kost Klampis Aji II Tipe C,Sukolilo,Surabaya Timur,Standar,875000,0,0,1,,,,,Mamikos,2026-11-29
+Kost IPR Keputih Tipe C,Sukolilo,Surabaya Timur,Standar,1675000,1,0,1,,,,,Mamikos,2026-11-29
+Kost Matra Ngagel Pucang Sewu,Gubeng,Surabaya Pusat,Standar,2515000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Siwalan Permai III Tipe B,Wonocolo,Surabaya Selatan,Standar,1200000,1,1,1,,,,,Mamikos,2026-11-29
+Kost IPR Keputih Tipe A,Sukolilo,Surabaya Timur,Standar,2175000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Kertajaya Utimami Tipe A,Gubeng,Surabaya Pusat,Standar,1615000,1,1,1,,,,,Mamikos,2026-11-29
+Kost IPR Keputih Tipe B,Sukolilo,Surabaya Timur,Standar,1925000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Siwalan Permai III Tipe A,Wonocolo,Surabaya Selatan,Standar,1400000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Kertajaya 10 Tipe A,Gubeng,Surabaya Pusat,Standar,840000,0,0,0,,,,,Mamikos,2026-11-29
+Kost Asri Utara XI Tipe A,Rungkut,Surabaya Timur,Standar,1275000,1,0,1,,,,,Mamikos,2026-11-29
+Kost Airlangga Tipe B,Gubeng,Surabaya Pusat,Standar,1300000,1,0,1,,,,,Mamikos,2026-11-29
+Kost Bumi Marina Emas Tipe B,Sukolilo,Surabaya Timur,Standar,950000,0,0,1,,,,,Mamikos,2026-11-29
+Kost Mulyosari Tipe A,Mulyorejo,Surabaya Timur,Standar,2325000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Mitra Jaya Bratang Tipe B,Wonokromo,Surabaya Selatan,Standar,700000,0,0,1,,,,,Mamikos,2026-11-29
+Kost Opung Erwin Tipe A (Mojo),Gubeng,Surabaya Pusat,Standar,1605000,1,1,1,,,,,Mamikos,2026-11-29
+Kost UBAYA Si Mbok Tipe A,Rungkut,Surabaya Timur,Standar,1375000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Melati Petra Kutisari Tipe C,Tenggilis Mejoyo,Surabaya Timur,Standar,1025000,1,0,1,,,,,Mamikos,2026-11-29
+Kost Oasis Tipe B,Rungkut,Surabaya Timur,Standar,1325000,1,0,1,,,,,Mamikos,2026-11-29
+Kost Shelia UPN Tipe B,Rungkut,Surabaya Timur,Standar,1285000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Valentino Tipe B,Sukolilo,Surabaya Timur,Standar,1550000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Melati Petra Kutisari Tipe B,Tenggilis Mejoyo,Surabaya Timur,Standar,1525000,1,0,1,,,,,Mamikos,2026-11-29
+Kost Arsyila Siwalankerto Tipe B,Gayungan,Surabaya Selatan,Standar,1375000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Tenggilis Mejoyo KH 14 Tipe A,Rungkut,Surabaya Timur,Standar,1325000,1,0,1,,,,,Mamikos,2026-11-29
+Kost Kertajaya Utimami Tipe C,Gubeng,Surabaya Pusat,Standar,1925000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Mulyosari Tipe B,Mulyorejo,Surabaya Timur,Standar,1825000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Graha Ara Tipe B,Gubeng,Surabaya Pusat,Standar,2525000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Griya 4S,Sukolilo,Surabaya Timur,Standar,1325000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Dhania Tipe D,Tenggilis Mejoyo,Surabaya Timur,Standar,1550000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Mitra Jaya Bratang Tipe A,Wonokromo,Surabaya Selatan,Standar,880000,0,0,1,,,,,Mamikos,2026-11-29
+Kost Melati Petra Kutisari Tipe A,Tenggilis Mejoyo,Surabaya Timur,Standar,2525000,1,0,1,,,,,Mamikos,2026-11-29
+Kost Griya Putri Bu Lidia,Sukolilo,Surabaya Timur,Standar,2399000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Jeehan Executive 1,Rungkut,Surabaya Timur,Deluxe,1750000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Brown UNESA Tipe A,Wiyung,Surabaya Barat,Standar,1825000,1,1,1,,,,,Mamikos,2026-11-29
+Kost 5 Bintang Tipe A,Sukolilo,Surabaya Timur,Standar,1570000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Sumurwelut Amd 53 Tipe A,Lakarsantri,Surabaya Barat,Standar,950000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Tj5 Vip,Lakarsantri,Surabaya Barat,Deluxe,2000000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Libra Tipe A,Tambaksari,Surabaya Timur,Standar,2525000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Mahasiswa Keputih Tipe A,Sukolilo,Surabaya Timur,Standar,1225000,1,0,1,,,,,Mamikos,2026-11-29
+Kost Autumn Living,Simokerto,Surabaya Pusat,Standar,1500000,1,0,1,,,,,Mamikos,2026-11-29
+Kost Bahagia UPN Tipe B,Rungkut,Surabaya Timur,Standar,1200000,1,0,1,,,,,Mamikos,2026-11-29
+Kost Griya Jakti Mulia,Jambangan,Surabaya Selatan,Standar,1500000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Kogge Tipe VVIP,Wonokromo,Surabaya Selatan,Eksklusif,1700000,1,1,1,,,,,Mamikos,2026-11-29
+Kost KIB 533 Tipe B (Kutisari),Tenggilis Mejoyo,Surabaya Timur,Standar,1075000,1,0,1,,,,,Mamikos,2026-11-29
+Kost Melati Petra Kutisari Tipe D,Tenggilis Mejoyo,Surabaya Timur,Standar,625000,1,0,1,,,,,Mamikos,2026-11-29
+Kost Griya Ayu Baratajaya Tipe A,Gubeng,Surabaya Pusat,Standar,1375000,1,0,1,,,,,Mamikos,2026-11-29
+Kost Classy Tipe B,Tenggilis Mejoyo,Surabaya Timur,Standar,2325000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Valentino Tipe C,Sukolilo,Surabaya Timur,Standar,1300000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Kupang Jaya Tipe Medium,Suko Manunggal,Surabaya Barat,Standar,1600000,1,0,1,,,,,Mamikos,2026-11-29
+Kost Dhania Tipe A,Tenggilis Mejoyo,Surabaya Timur,Standar,2200000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Dhana Tipe A,Mulyorejo,Surabaya Timur,Standar,1700000,1,0,1,,,,,Mamikos,2026-11-29
+Kost Ploso Timur VII,Tambaksari,Surabaya Timur,Standar,1700000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Skyla Tipe Premium Vvip,Wonokromo,Surabaya Selatan,Eksklusif,3450000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Bale Bali Putat Jaya Tipe A,Sawahan,Surabaya Pusat,Standar,1735000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Libra Tipe B,Tambaksari,Surabaya Timur,Standar,2025000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Casa De Java 1,Gubeng,Surabaya Pusat,Standar,3000000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Griya Merr Mezanin Deluxe,Rungkut,Surabaya Timur,Deluxe,1950000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Fortune Standart Room,Tenggilis Mejoyo,Surabaya Timur,Standar,1300000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Pajajaran,Tegalsari,Surabaya Pusat,Standar,2400000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Bu Kus Tipe A,Sambikerep,Surabaya Barat,Standar,1300000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Cozy Tipe Standard VVIP,Sambikerep,Surabaya Barat,Eksklusif,1750000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Istana Homestay,Mulyorejo,Surabaya Timur,Standar,1500000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Aliya,Wonocolo,Surabaya Selatan,Standar,1400000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Ibu Dewi Tipe C (Ngagel),Gubeng,Surabaya Pusat,Standar,1175000,0,0,1,,,,,Mamikos,2026-11-29
+Kost Onnie Rooms Tipe A,Sukolilo,Surabaya Timur,Standar,2225000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Medokan Asri Tengah II Tipe Executive,Rungkut,Surabaya Timur,Deluxe,1500000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Omega Inn Tipe Standard,Tandes,Surabaya Barat,Standar,1750000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Kozee Tipe Non Ac,Rungkut,Surabaya Timur,Standar,900000,0,1,1,,,,,Mamikos,2026-11-29
+Kost Siwalankerto Permai Tipe A,Wonocolo,Surabaya Selatan,Standar,1225000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Lula UNAIR Tipe A,Gubeng,Surabaya Pusat,Standar,1725000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Dreamz Tipe Vvip,Wiyung,Surabaya Barat,Eksklusif,1800000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Dhania Tipe B,Tenggilis Mejoyo,Surabaya Timur,Standar,2050000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Rensi Kejawan Gebang Tipe A,Sukolilo,Surabaya Timur,Standar,1625000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Bapak Paksi,Gubeng,Surabaya Pusat,Standar,1000000,0,0,1,,,,,Mamikos,2026-11-29
+Kost Spring Residence Tipe A,Wonocolo,Surabaya Selatan,Standar,1725000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Rancak Residence Executive,Tenggilis Mejoyo,Surabaya Timur,Deluxe,1890000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Kertajaya Utimami Tipe B,Gubeng,Surabaya Pusat,Standar,1885000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Bumi Marina Emas Tipe A,Sukolilo,Surabaya Timur,Standar,1700000,1,0,1,,,,,Mamikos,2026-11-29
+Kost Mahasiswa Keputih Tipe B,Sukolilo,Surabaya Timur,Standar,1375000,1,0,1,,,,,Mamikos,2026-11-29
+Kost Bu Mujiati,Kenjeran,Surabaya Timur,Standar,1300000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Aliya House 2 Tipe A,Gayungan,Surabaya Selatan,Standar,1500000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Dhania Tipe E,Tenggilis Mejoyo,Surabaya Timur,Standar,1450000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Siwalankerto Permai Tipe C,Wonocolo,Surabaya Selatan,Standar,925000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Arsyila Siwalankerto Tipe A,Gayungan,Surabaya Selatan,Standar,1675000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Ibu Enny,Sawahan,Surabaya Pusat,Standar,1500000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Hj Hasan Tipe B,Gubeng,Surabaya Pusat,Standar,1525000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Siwalankerto Permai Tipe B,Wonocolo,Surabaya Selatan,Standar,1125000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Griya Berkah Tipe Vip,Karangpilang,Surabaya Barat,Deluxe,1500000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Eksklusif Ngagel Tipe A,Gubeng,Surabaya Pusat,Eksklusif,2300000,0,0,1,,,,,Mamikos,2026-11-29
+Kost Hawa 2,Wiyung,Surabaya Barat,Standar,1500000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Brantas Permai Tipe A,Wiyung,Surabaya Barat,Standar,950000,0,1,1,,,,,Mamikos,2026-11-29
+Kost KIB 533 Tipe A (Kutisari),Tenggilis Mejoyo,Surabaya Timur,Standar,1375000,1,0,1,,,,,Mamikos,2026-11-29
+Kost PAW Executive,Tambaksari,Surabaya Timur,Deluxe,1900000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Graha Ara Tipe C,Gubeng,Surabaya Pusat,Standar,2255000,1,1,1,,,,,Mamikos,2026-11-29
+Kost UBAYA Si Mbok Tipe B,Rungkut,Surabaya Timur,Standar,1725000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Mas Bro Tipe A,Suko Manunggal,Surabaya Barat,Standar,750000,0,1,1,,,,,Mamikos,2026-11-29
+Kost Ibu Dewi Tipe A (Ngagel),Gubeng,Surabaya Pusat,Standar,1775000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Grand Nattaya Syariah Tipe A,Gayungan,Surabaya Selatan,Standar,2200000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Griya Sejahtera,Gunung Anyar,Surabaya Timur,Standar,1500000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Afifah Az Zahra III,Dukuh Pakis,Surabaya Barat,Standar,800000,0,1,1,,,,,Mamikos,2026-11-29
+Kost Bloominghome 2 Tipe Executive,Sukolilo,Surabaya Timur,Deluxe,2000000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Happy Home,Sukolilo,Surabaya Timur,Standar,2300000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Marama Tipe B,Sukolilo,Surabaya Timur,Standar,1875000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Oasis Tipe A,Rungkut,Surabaya Timur,Standar,1575000,1,0,1,,,,,Mamikos,2026-11-29
+Kost Griya Dua Tipe Sedang,Wonocolo,Surabaya Selatan,Standar,1500000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Crab River Airlangga Tipe B,Tambaksari,Surabaya Timur,Standar,1525000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Kertajaya 6 Tipe B,Gubeng,Surabaya Pusat,Standar,1900000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Griya Ayu Baratajaya Tipe B,Gubeng,Surabaya Pusat,Standar,1105000,1,0,1,,,,,Mamikos,2026-11-29
+Kost Phoenix Guest House,Dukuh Pakis,Surabaya Barat,Standar,2700001,1,1,1,,,,,Mamikos,2026-11-29
+Kost Homy,Rungkut,Surabaya Timur,Standar,1750000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Andreas Budi Purwanto Wijaya Tipe A,Wonocolo,Surabaya Selatan,Standar,1100000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Monic Living WM Dinoyo Tipe A,Tegalsari,Surabaya Pusat,Standar,1600000,1,0,1,,,,,Mamikos,2026-11-29
+Kost Tiara Sidosermo Tipe B,Wonocolo,Surabaya Selatan,Standar,1125000,1,0,1,,,,,Mamikos,2026-11-29
+Kost Q Tipe B (Sidosermo),Wonocolo,Surabaya Selatan,Standar,1775000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Rumah Sasa Tipe Single Room,Rungkut,Surabaya Timur,Standar,1700000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Kertajaya 6 Tipe A,Gubeng,Surabaya Pusat,Standar,1700000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Aurora House,Wiyung,Surabaya Barat,Standar,2500000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Griya Kippa Tipe A,Rungkut,Surabaya Timur,Standar,1300000,1,0,0,,,,,Mamikos,2026-11-29
+Kost 21 Tipe A (Kertajaya),Gubeng,Surabaya Pusat,Standar,1700000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Kertajaya Indah,Mulyorejo,Surabaya Timur,Standar,2300000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Valentino Tipe A,Sukolilo,Surabaya Timur,Standar,1800000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Classy Tipe D1,Tenggilis Mejoyo,Surabaya Timur,Standar,2750000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Sofia Tipe Superior,Gayungan,Surabaya Selatan,Deluxe,1900000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Monic Living WM Dinoyo Tipe B,Tegalsari,Surabaya Pusat,Standar,1500000,1,0,1,,,,,Mamikos,2026-11-29
+Kost Shelia UPN Tipe A,Rungkut,Surabaya Timur,Standar,1425000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Capsule A1,Simokerto,Surabaya Pusat,Standar,750000,1,0,1,,,,,Mamikos,2026-11-29
+Kost Griyaku Deluxe,Sukolilo,Surabaya Timur,Deluxe,1650000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Airlangga Tipe A,Gubeng,Surabaya Pusat,Standar,1500000,1,0,1,,,,,Mamikos,2026-11-29
+Kost Resident Puja 38,Gubeng,Surabaya Pusat,Standar,1800000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Dua,Tegalsari,Surabaya Pusat,Standar,600000,0,0,0,,,,,Mamikos,2026-11-29
+Kost Tiara Sidosermo Tipe A,Wonocolo,Surabaya Selatan,Standar,1400000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Crab River Airlangga Tipe A,Tambaksari,Surabaya Timur,Standar,1625000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Siwalankerto Timur Petra,Wonocolo,Surabaya Selatan,Standar,1500000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Sumbawa 4 Kamar Kecil,Gubeng,Surabaya Pusat,Standar,2100000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Kosane,Rungkut,Surabaya Timur,Standar,1799999,1,1,1,,,,,Mamikos,2026-11-29
+Kost Ismaitha Tipe A,Sukolilo,Surabaya Timur,Standar,1125000,1,0,1,,,,,Mamikos,2026-11-29
+Kost Graha Ara Tipe A,Gubeng,Surabaya Pusat,Standar,2825000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Bu Eko,Tambaksari,Surabaya Timur,Standar,1500000,1,1,1,,,,,Mamikos,2026-11-29
+Kost Classy Tipe A,Tenggilis Mejoyo,Surabaya Timur,Standar,2425000,1,1,1,,,,,Mamikos,2026-11-29
